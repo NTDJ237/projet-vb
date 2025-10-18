@@ -24,12 +24,13 @@ Public Class Form3
         With DataGridView1
                 .Columns.Add("Nom", "Nom")
                 .Columns.Add("Email", "Email")
-                .Columns.Add("Nationalite", "Nationalité")
-                .Columns.Add("Sexe", "Sexe")
-                .Columns.Add("Tel", "Téléphone")
+            .Columns.Add("Nationalite", "Nationalité")
+            .Columns.Add("Tel", "Téléphone")
+            .Columns.Add("Sexe", "Sexe")
 
-                ' Colonnes boutons
-                Dim btnModifier As New DataGridViewButtonColumn()
+
+            ' Colonnes boutons
+            Dim btnModifier As New DataGridViewButtonColumn()
                 btnModifier.HeaderText = "Action"
                 btnModifier.Text = "Modifier"
                 btnModifier.UseColumnTextForButtonValue = True
@@ -69,7 +70,7 @@ Public Class Form3
         listePersonnes.Add(p)
 
         ' Ajouter dans le DataGridView
-        DataGridView1.Rows.Add(p.Nom, p.Email, p.Nationnalite, p.Sexe, p.Telephone)
+        DataGridView1.Rows.Add(p.Nom, p.Email, p.Sexe, p.Telephone, p.Nationnalite)
 
         ' Réinitialiser les champs
         txtNom.Clear()
@@ -123,5 +124,9 @@ Public Class Form3
 
             End Select
         End If
+    End Sub
+
+    Private Sub Panel1_Paint(sender As Object, e As PaintEventArgs) Handles Panel1.Paint
+
     End Sub
 End Class

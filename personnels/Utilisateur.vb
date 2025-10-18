@@ -9,7 +9,8 @@
         Me.Nom = nom
         Me.Email = email
         Me.Nationnalite = nationalite
-        Me.Sexe = sexe
         Me.Telephone = telephone
+        Me.Sexe = sexe
+
     End Sub
 End Class

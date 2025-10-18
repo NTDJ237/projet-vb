@@ -22,7 +22,9 @@ Partial Class Form3
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Form3))
         Me.Panel1 = New System.Windows.Forms.Panel()
+        Me.DataGridView1 = New System.Windows.Forms.DataGridView()
         Me.btnRegister = New System.Windows.Forms.Button()
         Me.btnReset = New System.Windows.Forms.Button()
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
@@ -36,15 +38,14 @@ Partial Class Form3
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.txtNom = New System.Windows.Forms.TextBox()
-        Me.DataGridView1 = New System.Windows.Forms.DataGridView()
         Me.Panel1.SuspendLayout()
-        Me.GroupBox1.SuspendLayout()
         CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.GroupBox1.SuspendLayout()
         Me.SuspendLayout()
         '
         'Panel1
         '
-        Me.Panel1.BackgroundImage = Global.personnels.My.Resources.Resources.car3
+        Me.Panel1.BackgroundImage = CType(resources.GetObject("Panel1.BackgroundImage"), System.Drawing.Image)
         Me.Panel1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
         Me.Panel1.Controls.Add(Me.DataGridView1)
         Me.Panel1.Controls.Add(Me.btnRegister)
@@ -58,19 +59,30 @@ Partial Class Form3
         Me.Panel1.Controls.Add(Me.Label2)
         Me.Panel1.Controls.Add(Me.Label1)
         Me.Panel1.Controls.Add(Me.txtNom)
-        Me.Panel1.Location = New System.Drawing.Point(-1, -3)
+        Me.Panel1.Location = New System.Drawing.Point(-1, -4)
+        Me.Panel1.Margin = New System.Windows.Forms.Padding(4)
         Me.Panel1.Name = "Panel1"
-        Me.Panel1.Size = New System.Drawing.Size(746, 581)
+        Me.Panel1.Size = New System.Drawing.Size(995, 715)
         Me.Panel1.TabIndex = 0
+        '
+        'DataGridView1
+        '
+        Me.DataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        Me.DataGridView1.Location = New System.Drawing.Point(17, 510)
+        Me.DataGridView1.Margin = New System.Windows.Forms.Padding(4)
+        Me.DataGridView1.Name = "DataGridView1"
+        Me.DataGridView1.Size = New System.Drawing.Size(544, 170)
+        Me.DataGridView1.TabIndex = 12
         '
         'btnRegister
         '
         Me.btnRegister.BackColor = System.Drawing.SystemColors.ActiveCaptionText
         Me.btnRegister.Font = New System.Drawing.Font("Broadway", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnRegister.ForeColor = System.Drawing.SystemColors.ControlLightLight
-        Me.btnRegister.Location = New System.Drawing.Point(257, 370)
+        Me.btnRegister.Location = New System.Drawing.Point(343, 455)
+        Me.btnRegister.Margin = New System.Windows.Forms.Padding(4)
         Me.btnRegister.Name = "btnRegister"
-        Me.btnRegister.Size = New System.Drawing.Size(98, 38)
+        Me.btnRegister.Size = New System.Drawing.Size(131, 47)
         Me.btnRegister.TabIndex = 11
         Me.btnRegister.Text = "Register"
         Me.btnRegister.UseVisualStyleBackColor = False
@@ -80,9 +92,10 @@ Partial Class Form3
         Me.btnReset.BackColor = System.Drawing.SystemColors.ActiveCaptionText
         Me.btnReset.Font = New System.Drawing.Font("Broadway", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnReset.ForeColor = System.Drawing.SystemColors.ControlLightLight
-        Me.btnReset.Location = New System.Drawing.Point(49, 370)
+        Me.btnReset.Location = New System.Drawing.Point(65, 455)
+        Me.btnReset.Margin = New System.Windows.Forms.Padding(4)
         Me.btnReset.Name = "btnReset"
-        Me.btnReset.Size = New System.Drawing.Size(98, 38)
+        Me.btnReset.Size = New System.Drawing.Size(131, 47)
         Me.btnReset.TabIndex = 10
         Me.btnReset.Text = "Reset"
         Me.btnReset.UseVisualStyleBackColor = False
@@ -94,9 +107,11 @@ Partial Class Form3
         Me.GroupBox1.Controls.Add(Me.chkHomme)
         Me.GroupBox1.Font = New System.Drawing.Font("Broadway", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.GroupBox1.ForeColor = System.Drawing.SystemColors.ControlLightLight
-        Me.GroupBox1.Location = New System.Drawing.Point(31, 286)
+        Me.GroupBox1.Location = New System.Drawing.Point(41, 352)
+        Me.GroupBox1.Margin = New System.Windows.Forms.Padding(4)
         Me.GroupBox1.Name = "GroupBox1"
-        Me.GroupBox1.Size = New System.Drawing.Size(376, 67)
+        Me.GroupBox1.Padding = New System.Windows.Forms.Padding(4)
+        Me.GroupBox1.Size = New System.Drawing.Size(501, 82)
         Me.GroupBox1.TabIndex = 8
         Me.GroupBox1.TabStop = False
         Me.GroupBox1.Text = "Sexe"
@@ -104,9 +119,10 @@ Partial Class Form3
         'chkFemme
         '
         Me.chkFemme.AutoSize = True
-        Me.chkFemme.Location = New System.Drawing.Point(240, 31)
+        Me.chkFemme.Location = New System.Drawing.Point(320, 38)
+        Me.chkFemme.Margin = New System.Windows.Forms.Padding(4)
         Me.chkFemme.Name = "chkFemme"
-        Me.chkFemme.Size = New System.Drawing.Size(94, 23)
+        Me.chkFemme.Size = New System.Drawing.Size(115, 26)
         Me.chkFemme.TabIndex = 1
         Me.chkFemme.Text = "Femme"
         Me.chkFemme.UseVisualStyleBackColor = True
@@ -114,9 +130,10 @@ Partial Class Form3
         'chkHomme
         '
         Me.chkHomme.AutoSize = True
-        Me.chkHomme.Location = New System.Drawing.Point(49, 31)
+        Me.chkHomme.Location = New System.Drawing.Point(65, 38)
+        Me.chkHomme.Margin = New System.Windows.Forms.Padding(4)
         Me.chkHomme.Name = "chkHomme"
-        Me.chkHomme.Size = New System.Drawing.Size(96, 23)
+        Me.chkHomme.Size = New System.Drawing.Size(117, 26)
         Me.chkHomme.TabIndex = 0
         Me.chkHomme.Text = "Homme"
         Me.chkHomme.UseVisualStyleBackColor = True
@@ -127,9 +144,10 @@ Partial Class Form3
         Me.Label4.BackColor = System.Drawing.Color.Transparent
         Me.Label4.Font = New System.Drawing.Font("Broadway", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label4.ForeColor = System.Drawing.SystemColors.ControlLightLight
-        Me.Label4.Location = New System.Drawing.Point(27, 237)
+        Me.Label4.Location = New System.Drawing.Point(36, 292)
+        Me.Label4.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(119, 19)
+        Me.Label4.Size = New System.Drawing.Size(146, 22)
         Me.Label4.TabIndex = 7
         Me.Label4.Text = "Nationnality"
         '
@@ -137,25 +155,28 @@ Partial Class Form3
         '
         Me.cboNationnalite.Font = New System.Drawing.Font("Microsoft YaHei UI", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.cboNationnalite.FormattingEnabled = True
-        Me.cboNationnalite.Location = New System.Drawing.Point(157, 233)
+        Me.cboNationnalite.Location = New System.Drawing.Point(209, 287)
+        Me.cboNationnalite.Margin = New System.Windows.Forms.Padding(4)
         Me.cboNationnalite.Name = "cboNationnalite"
-        Me.cboNationnalite.Size = New System.Drawing.Size(250, 28)
+        Me.cboNationnalite.Size = New System.Drawing.Size(332, 33)
         Me.cboNationnalite.TabIndex = 6
         '
         'txtEmail
         '
         Me.txtEmail.Font = New System.Drawing.Font("Microsoft YaHei UI", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtEmail.Location = New System.Drawing.Point(157, 114)
+        Me.txtEmail.Location = New System.Drawing.Point(209, 140)
+        Me.txtEmail.Margin = New System.Windows.Forms.Padding(4)
         Me.txtEmail.Name = "txtEmail"
-        Me.txtEmail.Size = New System.Drawing.Size(250, 28)
+        Me.txtEmail.Size = New System.Drawing.Size(332, 33)
         Me.txtEmail.TabIndex = 5
         '
         'txtTel
         '
         Me.txtTel.Font = New System.Drawing.Font("Microsoft YaHei UI", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtTel.Location = New System.Drawing.Point(157, 171)
+        Me.txtTel.Location = New System.Drawing.Point(209, 210)
+        Me.txtTel.Margin = New System.Windows.Forms.Padding(4)
         Me.txtTel.Name = "txtTel"
-        Me.txtTel.Size = New System.Drawing.Size(250, 28)
+        Me.txtTel.Size = New System.Drawing.Size(332, 33)
         Me.txtTel.TabIndex = 4
         '
         'Label3
@@ -164,9 +185,10 @@ Partial Class Form3
         Me.Label3.BackColor = System.Drawing.Color.Transparent
         Me.Label3.Font = New System.Drawing.Font("Broadway", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label3.ForeColor = System.Drawing.SystemColors.ControlLightLight
-        Me.Label3.Location = New System.Drawing.Point(45, 133)
+        Me.Label3.Location = New System.Drawing.Point(60, 164)
+        Me.Label3.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(61, 19)
+        Me.Label3.Size = New System.Drawing.Size(74, 22)
         Me.Label3.TabIndex = 3
         Me.Label3.Text = "Email"
         '
@@ -176,9 +198,10 @@ Partial Class Form3
         Me.Label2.BackColor = System.Drawing.Color.Transparent
         Me.Label2.Font = New System.Drawing.Font("Broadway", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label2.ForeColor = System.Drawing.SystemColors.ControlLightLight
-        Me.Label2.Location = New System.Drawing.Point(13, 180)
+        Me.Label2.Location = New System.Drawing.Point(17, 222)
+        Me.Label2.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(102, 19)
+        Me.Label2.Size = New System.Drawing.Size(124, 22)
         Me.Label2.TabIndex = 2
         Me.Label2.Text = "Telephone"
         '
@@ -188,41 +211,36 @@ Partial Class Form3
         Me.Label1.BackColor = System.Drawing.Color.Transparent
         Me.Label1.Font = New System.Drawing.Font("Broadway", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.ForeColor = System.Drawing.SystemColors.ControlLightLight
-        Me.Label1.Location = New System.Drawing.Point(45, 75)
+        Me.Label1.Location = New System.Drawing.Point(60, 92)
+        Me.Label1.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(60, 19)
+        Me.Label1.Size = New System.Drawing.Size(74, 22)
         Me.Label1.TabIndex = 1
         Me.Label1.Text = "Name"
         '
         'txtNom
         '
         Me.txtNom.Font = New System.Drawing.Font("Microsoft YaHei UI", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.txtNom.Location = New System.Drawing.Point(157, 70)
+        Me.txtNom.Location = New System.Drawing.Point(209, 86)
+        Me.txtNom.Margin = New System.Windows.Forms.Padding(4)
         Me.txtNom.Name = "txtNom"
-        Me.txtNom.Size = New System.Drawing.Size(250, 28)
+        Me.txtNom.Size = New System.Drawing.Size(332, 33)
         Me.txtNom.TabIndex = 0
-        '
-        'DataGridView1
-        '
-        Me.DataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.DataGridView1.Location = New System.Drawing.Point(13, 414)
-        Me.DataGridView1.Name = "DataGridView1"
-        Me.DataGridView1.Size = New System.Drawing.Size(408, 138)
-        Me.DataGridView1.TabIndex = 12
         '
         'Form3
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(432, 561)
+        Me.ClientSize = New System.Drawing.Size(653, 690)
         Me.Controls.Add(Me.Panel1)
+        Me.Margin = New System.Windows.Forms.Padding(4)
         Me.Name = "Form3"
         Me.Text = "Form3"
         Me.Panel1.ResumeLayout(False)
         Me.Panel1.PerformLayout()
+        CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.GroupBox1.ResumeLayout(False)
         Me.GroupBox1.PerformLayout()
-        CType(Me.DataGridView1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
 
     End Sub
